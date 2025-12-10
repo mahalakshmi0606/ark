@@ -1,0 +1,53 @@
+engineering services:
+		 
+
+With extensive expertise in the technical sector and a team of highly skilled professionals, the GROUP provides the following engineering services:  
+
+- **Engineering Design Support** using ETAP software, covering harmonic analysis, load flow studies, voltage drop calculations, short circuit analysis, and protective relay coordination and settings.  
+- **Provision of Engineering & Design Support Personnel** for on-site and remote assistance.  
+- **Design Assistance** for CT/VT selection, cable routing, and termination schedules.  
+- **SCADA and SCMS Solutions** for control and monitoring in turnkey projects.  
+- **Project Management Consultancy** for power infrastructure projects.  
+- **Engineering of Control, Protection & SCMS Panels** as well as LV distribution board design.  
+  
+
+### **TECHNICAL FIELD SERVICES**  
+
+- **Testing and Commissioning** of substation equipment ranging from 400kV to LV systems.  
+- **Assignment of Experienced Engineers** for Factory Acceptance Testing (FAT) and Third-Party Inspections.  
+- **Operation and Maintenance** of power supply equipment.  
+- **Installation Services** for LV power and control cable laying, including cable trays within substations and building premises.  
+- **33/11kV Cable Laying** along with 33kV and 11kV cable terminations and jointing.  
+- **Residual Life Assessment (RLA) Studies** for substations and plant equipment.  
+- **Consultancy Services** for diagnostic testing, type testing, and life expectancy analysis of HV equipment.  
+- **Deployment of Certified Engineers** approved by DEWA, FEWA, ADWEA, ADDC, and AADC for utility substation projects.  
+- **Project Management Support** in obtaining Power Electrical NOCs from government authorities.  
+
+
+### **TEST EQUIPMENT RENTAL SERVICES**  
+
+We support various projects across the UAE and the Middle East by offering a wide range of premium, branded testing equipment for rent. All our equipment is calibrated and maintained in accordance with the manufacturer’s guidelines.  
+
+- **Secondary Injection Testing Equipment** – Omicron 356, Omicron 256, Plus Series.  
+- **Multifunction Primary Injection Test Equipment** – Omicron CPC-100 and TORKEL 860.  
+- **Primary Injection Test Kits** – Including HV test kits, circuit breaker analyzers, contact resistance measurement kits, insulation testers, and CT analyzers.  
+- **DC Testing Solutions** – DC battery load banks, DC source kits, insulation testers, and variacs.  
+- **Substation Testing Kits** – Comprehensive solutions for substation equipment testing.  
+
+We are just a call away to provide you with prompt and reliable test equipment rental services.  
+
+
+### **MANUFACTURING**  
+
+A team of highly experienced professionals with in-depth knowledge of local standards and requirements was assembled to design and manufacture products tailored to individual customer specifications.  
+
+- **Control & Relay Panels** (132kV & 33kV)  
+- **Substation Control and Monitoring Systems** – SCADA Panels  
+- **Local Control Cubicles (LCC Panels)** for Switchgear  
+- **Remote Tap Changing Control Cubicles**  
+- **Fault Monitoring System Panels**  
+- **SCADA / LDC / DMS Marshalling Panels**  
+- **Under Frequency and Load Shedding Panels**  
+- **Power Control Switchgear** – Assembly and Integration  
+- **Power Distribution Panels** – Assembly and Integration  
+
